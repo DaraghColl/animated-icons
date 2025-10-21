@@ -1,6 +1,7 @@
 import type { IconRegistry } from '../types/icon';
-import { bell } from './bell';
 import { atom } from './atom';
+import { airVent } from './air-vent';
+import { bell } from './bell';
 import { brush } from './brush';
 import { bubbles } from './bubbles';
 import { bike } from './bike';
@@ -20,8 +21,9 @@ import { trash } from './trash';
 import { wifi } from './wifi';
 
 export const iconRegistry: IconRegistry = {
-  bell,
+  airVent,
   atom,
+  bell,
   brush,
   bubbles,
   bike,
