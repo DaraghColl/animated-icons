@@ -7,7 +7,7 @@ const container = {
   hidden: { opacity: 0 },
   show: {
     opacity: 1,
-    transition: { staggerChildren: 0.1, delayChildren: 0.1 },
+    transition: { staggerChildren: 0.1, delayChildren: 0.75 },
   },
 };
 
@@ -31,7 +31,7 @@ const IconGallery = () => {
           variants={animationItemVariants}
           transition={{ duration: 0.1, type: 'spring', stiffness: 100 }}
           key={icon.id}
-          className="example-trigger w-fit cursor-pointer rounded bg-neutral-50 p-4 shadow-sm dark:border dark:border-neutral-900 dark:bg-neutral-950"
+          className="example-trigger relative w-fit cursor-pointer rounded bg-neutral-50 p-4 shadow-sm dark:border dark:border-neutral-900 dark:bg-neutral-950"
           aria-label={`Icon: ${icon.title} - click to view code`}
         >
           <div

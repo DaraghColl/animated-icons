@@ -1,6 +1,7 @@
 import { IconGallery } from './components/IconGallery/IconGallery';
 import { GlobalIconStyles } from './components/GlobalStyles/GlobalIconStyles';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
+import { motion } from 'motion/react';
 
 function App() {
   return (
@@ -10,8 +11,20 @@ function App() {
       </div>
       {/* Header */}
       <div className="mt-5 mb-10 text-center">
-        <h1 className="mb-10 text-center text-7xl">Animated Icons</h1>
-        <p className="text-lg">
+        <motion.h1
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, type: 'tween', stiffness: 50 }}
+          className="mb-10 text-center text-7xl"
+        >
+          Animated Icons
+        </motion.h1>
+        <motion.p
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, type: 'tween', stiffness: 50, delay: 0.25 }}
+          className="text-lg"
+        >
           Zero dependency, css animated icons based on{' '}
           <a
             href="https://lucide.dev/icons/"
@@ -20,13 +33,18 @@ function App() {
           >
             lucide icons
           </a>
-        </p>
+        </motion.p>
       </div>
       <GlobalIconStyles />
 
-      <p className="mt-10 text-center text-sm text-neutral-600 dark:text-neutral-200">
+      <motion.p
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.3, type: 'tween', stiffness: 50, delay: 0.5 }}
+        className="mt-10 text-center text-sm text-neutral-600 dark:text-neutral-200"
+      >
         hover to animate - click to get code
-      </p>
+      </motion.p>
       <IconGallery />
     </div>
   );
