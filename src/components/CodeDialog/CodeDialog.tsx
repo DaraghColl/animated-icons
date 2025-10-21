@@ -1,8 +1,7 @@
 import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Clipboard, XCircle } from 'lucide-react';
-import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
-import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
+import { Highlight, themes } from 'prism-react-renderer';
 import { useCodeDialog } from '@/context/CodeDialog/useCodeDialog';
 
 const copyCode = (code: string) => {
@@ -57,18 +56,26 @@ const CodeDialog = () => {
                       <Clipboard />
                     </button>
                   </div>
-                  <motion.div className="rounded p-4 text-xs dark:bg-neutral-950 [&_code]:!bg-transparent [&_pre]:!bg-transparent">
-                    <SyntaxHighlighter
-                      language={code === svg ? 'html' : 'css'}
-                      style={vscDarkPlus}
-                      customStyle={{
-                        backgroundColor: 'transparent',
-                      }}
-                      wrapLines={true}
-                    >
-                      {code}
-                    </SyntaxHighlighter>
-                  </motion.div>
+                  <Highlight
+                    theme={themes.vsDark}
+                    code={code}
+                    language={index === 0 ? 'html' : 'css'}
+                  >
+                    {({ className, style, tokens, getLineProps, getTokenProps }) => (
+                      <pre
+                        className={`${className} overflow-auto rounded p-4 text-xs`}
+                        style={{ ...style, backgroundColor: 'transparent' }}
+                      >
+                        {tokens.map((line, i) => (
+                          <div key={i} {...getLineProps({ line })}>
+                            {line.map((token, key) => (
+                              <span key={key} {...getTokenProps({ token })} />
+                            ))}
+                          </div>
+                        ))}
+                      </pre>
+                    )}
+                  </Highlight>
                 </div>
               ))}
             </div>

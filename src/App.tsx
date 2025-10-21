@@ -1,9 +1,14 @@
+import { lazy, Suspense } from 'react';
 import { motion } from 'motion/react';
 import { IconGallery } from './components/IconGallery/IconGallery';
 import { GlobalIconStyles } from './components/GlobalStyles/GlobalIconStyles';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { CodeDialogProvider } from './context/CodeDialog/CodeDialog';
-import { CodeDialog } from './components/CodeDialog/CodeDialog';
+
+// Lazy load CodeDialog to reduce initial bundle size (includes syntax-highlighter)
+const CodeDialog = lazy(() =>
+  import('./components/CodeDialog/CodeDialog').then(module => ({ default: module.CodeDialog }))
+);
 
 function App() {
   return (
@@ -12,7 +17,9 @@ function App() {
         <div className="flex justify-end">
           <ThemeToggle />
         </div>
-        <CodeDialog />
+        <Suspense fallback={null}>
+          <CodeDialog />
+        </Suspense>
         {/* Header */}
         <div className="mt-5 mb-10 text-center">
           <motion.h1
