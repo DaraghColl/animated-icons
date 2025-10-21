@@ -1,0 +1,55 @@
+import type { IconRegistry } from '../types/icon';
+import { bell } from './bell';
+import { atom } from './atom';
+import { brush } from './brush';
+import { bubbles } from './bubbles';
+import { bike } from './bike';
+import { chartLine } from './chart-line';
+import { chartScatter } from './chart-scatter';
+import { chartSpline } from './chart-spline';
+import { check } from './check';
+import { clipboard } from './clipboard';
+import { fan } from './fan';
+import { keyboard } from './keyboard';
+import { minus } from './minus';
+import { orbit } from './orbit';
+import { plus } from './plus';
+import { rocket } from './rocket';
+import { toggle } from './toggle';
+import { trash } from './trash';
+import { wifi } from './wifi';
+
+export const iconRegistry: IconRegistry = {
+  bell,
+  atom,
+  brush,
+  bubbles,
+  bike,
+  chartLine,
+  chartScatter,
+  chartSpline,
+  check,
+  clipboard,
+  fan,
+  keyboard,
+  minus,
+  orbit,
+  plus,
+  rocket,
+  toggle,
+  trash,
+  wifi,
+};
+
+const getAllIcons = () => Object.values(iconRegistry);
+
+const getIcon = (id: string) => iconRegistry[id];
+
+// Get all CSS for global injection
+const getAllIconsCSS = () => {
+  return Object.values(iconRegistry)
+    .map(icon => icon.css)
+    .join('\n\n');
+};
+
+export { getAllIcons, getIcon, getAllIconsCSS };
