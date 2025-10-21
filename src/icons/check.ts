@@ -40,11 +40,11 @@ const check: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .check__circle {
+    .animated .check__circle {
       animation: check-draw 1.5s ease-out;
     }
 
-    .example-trigger:hover .check__line {
+    .animated .check__line {
       animation: check-draw 2s ease-out 0.5s;
       animation-fill-mode: both;
     }

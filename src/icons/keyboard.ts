@@ -42,21 +42,21 @@ const keyboard: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .keyboard__key--1 {
+    .animated .keyboard__key--1 {
       animation: keyboard-key-fade-in 1s ease-out;
     }
 
-    .example-trigger:hover .keyboard__key--2 {
+    .animated .keyboard__key--2 {
       animation: keyboard-key-fade-in 1s ease-out 0.1s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .keyboard__key--3 {
+    .animated .keyboard__key--3 {
       animation: keyboard-key-fade-in 1s ease-out 0.2s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .keyboard__key--4 {
+    .animated .keyboard__key--4 {
       animation: keyboard-key-fade-in 1s ease-out 0.3s;
       animation-fill-mode: both;
     }

@@ -37,22 +37,22 @@ const wifi: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .wifi__1 {
+    .animated .wifi__1 {
       animation: wifi-fade-in 1s ease-out;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .wifi__2 {
+    .animated .wifi__2 {
       animation: wifi-fade-in 1s ease-out 0.25s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .wifi__3 {
+    .animated .wifi__3 {
       animation: wifi-fade-in 1s ease-out 0.5s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .wifi__4 {
+    .animated .wifi__4 {
       animation: wifi-fade-in 1s ease-out 0.75s;
       animation-fill-mode: both;
     }

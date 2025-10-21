@@ -52,11 +52,11 @@ const minus: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .minus__container {
+    .animated .minus__container {
       animation: minus-container-rotate 1s ease-in-out forwards;
     }
 
-    .example-trigger:hover .minus__line {
+    .animated .minus__line {
       animation: minus-line-rotate 1s ease-in-out forwards;
     }
   `,

@@ -42,7 +42,7 @@ const fan: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .fan__blades {
+    .animated .fan__blades {
       animation: fan-spin 1s ease-in-out;
     }
   `,

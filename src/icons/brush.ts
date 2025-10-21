@@ -54,7 +54,7 @@ const brush: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .brush {
+    .animated .brush {
       animation: brush-shake 1s ease-in-out;
     }
   `,

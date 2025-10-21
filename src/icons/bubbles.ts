@@ -41,17 +41,17 @@ const bubbles: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .bubbles__line,
-    .example-trigger:hover .bubbles__circle__1 {
+    .animated .bubbles__line,
+    .animated .bubbles__circle__1 {
       animation: bubbles-fade-in 1s ease-out;
     }
 
-    .example-trigger:hover .bubbles__circle__2 {
+    .animated .bubbles__circle__2 {
       animation: bubbles-fade-in 1s ease-out 0.5s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .bubbles__circle__3 {
+    .animated .bubbles__circle__3 {
       animation: bubbles-fade-in 1s ease-out 1s;
       animation-fill-mode: both;
     }

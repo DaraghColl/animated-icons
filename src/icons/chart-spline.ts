@@ -39,7 +39,7 @@ const chartSpline: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .chart-spline__line {
+    .animated .chart-spline__line {
       animation: chart-spline-draw 3s ease-out;
     }
   `,

@@ -53,12 +53,12 @@ const plus: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .plus__container {
+    .animated .plus__container {
       animation: plus-container-rotate 1s ease-in-out forwards;
     }
 
-    .example-trigger:hover .plus__line--1,
-    .example-trigger:hover .plus__line--2 {
+    .animated .plus__line--1,
+    .animated .plus__line--2 {
       animation: plus-line-rotate 1s ease-in-out forwards;
     }
   `,

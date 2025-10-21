@@ -61,11 +61,11 @@ const clipboard: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .clipboard__pen {
+    .animated .clipboard__pen {
       animation: clipboard-pen-wiggle 1s ease-out;
     }
 
-    .example-trigger:hover .clipboard__note {
+    .animated .clipboard__note {
       animation: clipboard-note-fade-in 1s ease-out 0.1s;
       animation-fill-mode: both;
     }

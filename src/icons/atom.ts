@@ -76,16 +76,16 @@ const atom: AnimatedIcon = {
       overflow: visible;
     }
 
-    .example-trigger:hover .atom__center {
+    .animated .atom__center {
       animation: atom-center-blink 1s ease-in-out;
     }
 
-    .example-trigger:hover .atom__circle_1 {
+    .animated .atom__circle_1 {
       animation: atom-circle-1-spin 1s ease-in-out;
       transform-origin: center center;
     }
 
-    .example-trigger:hover .atom__circle_2 {
+    .animated .atom__circle_2 {
       animation: atom-circle-2-spin 1s ease-in-out;
       transform-origin: center center;
     }

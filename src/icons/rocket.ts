@@ -64,11 +64,11 @@ const rocket: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .rocket {
+    .animated .rocket {
       animation: rocket-tilt 1s ease-in-out;
     }
 
-    .example-trigger:hover .rocket__fire {
+    .animated .rocket__fire {
       animation: rocket-fire-scale 1s ease-in-out;
     }
   `,

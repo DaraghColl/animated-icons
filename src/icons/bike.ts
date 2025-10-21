@@ -48,7 +48,7 @@ const bike: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .bike {
+    .animated .bike {
       animation: bike-rotate 1s ease-in-out;
     }
   `,

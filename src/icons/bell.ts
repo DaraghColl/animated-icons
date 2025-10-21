@@ -33,11 +33,11 @@ const bell: AnimatedIcon = {
       transform-origin: center center;
     }
 
-    .example-trigger:hover .bell__container {
+    .animated .bell__container {
       animation: bell-shake-container 1s ease-in-out;
     }
 
-    .example-trigger:hover .bell__ringer {
+    .animated .bell__ringer {
       animation: bell-shake-ringer 1s ease-in-out;
     }
 

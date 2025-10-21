@@ -43,8 +43,8 @@ const airVent: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .air-vent__air--1,
-    .example-trigger:hover .air-vent__air--2 {
+    .animated .air-vent__air--1,
+    .animated .air-vent__air--2 {
       animation: air-blow 1s ease-in-out 2;
     }
   `,

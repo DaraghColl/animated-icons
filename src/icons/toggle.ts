@@ -44,7 +44,7 @@ const toggle: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .toggle__circle {
+    .animated .toggle__circle {
       animation: toggle-move 1s ease-in-out;
     }
   `,

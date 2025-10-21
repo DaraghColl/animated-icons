@@ -53,11 +53,11 @@ const orbit: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .orbit__inner-circle {
+    .animated .orbit__inner-circle {
       animation: orbit-inner-circle-pulse 1s ease-in-out forwards;
     }
 
-    .example-trigger:hover .orbit {
+    .animated .orbit {
       animation: orbit-rotate-scale 1s ease-in-out forwards; /* Added 'forwards' */
     }
   `,

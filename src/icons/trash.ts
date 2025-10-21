@@ -45,7 +45,7 @@ const trash: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .trash__lid {
+    .animated .trash__lid {
       animation: trash-lid-move 1s ease-in-out;
     }
   `,

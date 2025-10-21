@@ -69,26 +69,26 @@ const chartScatter: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .chart-scatter__circle--1 {
+    .animated .chart-scatter__circle--1 {
       animation: chart-scatter-fade-in 1s ease-in-out;
     }
 
-    .example-trigger:hover .chart-scatter__circle--2 {
+    .animated .chart-scatter__circle--2 {
       animation: chart-scatter-fade-in 1s ease-in-out 0.1s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .chart-scatter__circle--3 {
+    .animated .chart-scatter__circle--3 {
       animation: chart-scatter-fade-in 1s ease-in-out 0.2s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .chart-scatter__circle--4 {
+    .animated .chart-scatter__circle--4 {
       animation: chart-scatter-fade-in 1s ease-in-out 0.3s;
       animation-fill-mode: both;
     }
 
-    .example-trigger:hover .chart-scatter__circle--5 {
+    .animated .chart-scatter__circle--5 {
       animation: chart-scatter-fade-in 1s ease-in-out 0.4s;
       animation-fill-mode: both;
     }

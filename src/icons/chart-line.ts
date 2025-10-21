@@ -39,7 +39,7 @@ const chartLine: AnimatedIcon = {
       }
     }
 
-    .example-trigger:hover .chart-line__line {
+    .animated .chart-line__line {
       animation: chart-line-draw 3s ease-out;
     }
   `,
