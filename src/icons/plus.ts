@@ -35,6 +35,15 @@ const plus: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .plus__container {
+      animation: plus-container-rotate 1s ease-in-out forwards;
+    }
+
+    .animated .plus__line--1,
+    .animated .plus__line--2 {
+      animation: plus-line-rotate 1s ease-in-out forwards;
+    }
+
     @keyframes plus-container-rotate {
       0% {
         transform: rotate(0deg);
@@ -51,15 +60,6 @@ const plus: AnimatedIcon = {
       100% {
         transform: rotate(180deg);
       }
-    }
-
-    .animated .plus__container {
-      animation: plus-container-rotate 1s ease-in-out forwards;
-    }
-
-    .animated .plus__line--1,
-    .animated .plus__line--2 {
-      animation: plus-line-rotate 1s ease-in-out forwards;
     }
   `,
 };

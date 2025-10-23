@@ -36,6 +36,15 @@ const clipboard: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .clipboard__pen {
+      animation: clipboard-pen-wiggle 1s ease-out;
+    }
+
+    .animated .clipboard__note {
+      animation: clipboard-note-fade-in 1s ease-out 0.1s;
+      animation-fill-mode: both;
+    }
+
     @keyframes clipboard-pen-wiggle {
       0%,
       100% {
@@ -59,15 +68,6 @@ const clipboard: AnimatedIcon = {
       100% {
         opacity: 1;
       }
-    }
-
-    .animated .clipboard__pen {
-      animation: clipboard-pen-wiggle 1s ease-out;
-    }
-
-    .animated .clipboard__note {
-      animation: clipboard-note-fade-in 1s ease-out 0.1s;
-      animation-fill-mode: both;
     }
   `,
 };

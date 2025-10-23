@@ -60,15 +60,6 @@ const chartScatter: AnimatedIcon = {
       overflow: visible;
     }
 
-    @keyframes chart-scatter-fade-in {
-      0% {
-        opacity: 0;
-      }
-      100% {
-        opacity: 1;
-      }
-    }
-
     .animated .chart-scatter__circle--1 {
       animation: chart-scatter-fade-in 1s ease-in-out;
     }
@@ -91,6 +82,15 @@ const chartScatter: AnimatedIcon = {
     .animated .chart-scatter__circle--5 {
       animation: chart-scatter-fade-in 1s ease-in-out 0.4s;
       animation-fill-mode: both;
+    }
+
+    @keyframes chart-scatter-fade-in {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
     }
   `,
 };

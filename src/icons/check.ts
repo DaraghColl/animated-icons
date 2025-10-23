@@ -31,15 +31,6 @@ const check: AnimatedIcon = {
       stroke-dasharray: 100;
     }
 
-    @keyframes check-draw {
-      0% {
-        stroke-dashoffset: 100;
-      }
-      100% {
-        stroke-dashoffset: 0;
-      }
-    }
-
     .animated .check__circle {
       animation: check-draw 1.5s ease-out;
     }
@@ -47,6 +38,15 @@ const check: AnimatedIcon = {
     .animated .check__line {
       animation: check-draw 2s ease-out 0.5s;
       animation-fill-mode: both;
+    }
+
+    @keyframes check-draw {
+      0% {
+        stroke-dashoffset: 100;
+      }
+      100% {
+        stroke-dashoffset: 0;
+      }
     }
   `,
 };

@@ -35,6 +35,10 @@ const trash: AnimatedIcon = {
       transform-origin: top center;
     }
 
+    .animated .trash__lid {
+      animation: trash-lid-move 1s ease-in-out;
+    }
+
     @keyframes trash-lid-move {
       0%,
       100% {
@@ -43,10 +47,6 @@ const trash: AnimatedIcon = {
       50% {
         transform: rotate(15deg) translateY(-2px);
       }
-    }
-
-    .animated .trash__lid {
-      animation: trash-lid-move 1s ease-in-out;
     }
   `,
 };

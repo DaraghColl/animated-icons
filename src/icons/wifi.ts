@@ -28,15 +28,6 @@ const wifi: AnimatedIcon = {
       overflow: visible;
     }
 
-    @keyframes wifi-fade-in {
-      0% {
-        opacity: 0;
-      }
-      100% {
-        opacity: 1;
-      }
-    }
-
     .animated .wifi__1 {
       animation: wifi-fade-in 1s ease-out;
       animation-fill-mode: both;
@@ -55,6 +46,15 @@ const wifi: AnimatedIcon = {
     .animated .wifi__4 {
       animation: wifi-fade-in 1s ease-out 0.75s;
       animation-fill-mode: both;
+    }
+
+    @keyframes wifi-fade-in {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
     }
   `,
 };

@@ -33,6 +33,10 @@ const bike: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .bike {
+      animation: bike-rotate 1s ease-in-out;
+    }
+
     @keyframes bike-rotate {
       0% {
         transform: rotate(0deg);
@@ -46,10 +50,6 @@ const bike: AnimatedIcon = {
       100% {
         transform: rotate(0deg);
       }
-    }
-
-    .animated .bike {
-      animation: bike-rotate 1s ease-in-out;
     }
   `,
 };
