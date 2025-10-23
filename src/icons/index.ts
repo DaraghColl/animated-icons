@@ -1,7 +1,9 @@
 import type { IconRegistry } from '../types/icon';
 import { accessibility } from './accessibility';
-import { atom } from './atom';
+import { alignEndHorizontal } from './align-end-horizontal';
+import { alignEndVertical } from './align-end-vertical';
 import { airVent } from './air-vent';
+import { atom } from './atom';
 import { bell } from './bell';
 import { brush } from './brush';
 import { bubbles } from './bubbles';
@@ -24,6 +26,8 @@ import { wifi } from './wifi';
 export const iconRegistry: IconRegistry = {
   accessibility,
   airVent,
+  alignEndHorizontal,
+  alignEndVertical,
   atom,
   bell,
   brush,
