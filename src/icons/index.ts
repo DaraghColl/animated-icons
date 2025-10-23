@@ -4,6 +4,7 @@ import { alignEndHorizontal } from './align-end-horizontal';
 import { alignEndVertical } from './align-end-vertical';
 import { airVent } from './air-vent';
 import { anchor } from './anchor';
+import { apple } from './apple';
 import { atom } from './atom';
 import { bell } from './bell';
 import { brush } from './brush';
@@ -30,6 +31,7 @@ export const iconRegistry: IconRegistry = {
   alignEndHorizontal,
   alignEndVertical,
   anchor,
+  apple,
   atom,
   bell,
   brush,
