@@ -3,6 +3,7 @@ import { accessibility } from './accessibility';
 import { alignEndHorizontal } from './align-end-horizontal';
 import { alignEndVertical } from './align-end-vertical';
 import { airVent } from './air-vent';
+import { anchor } from './anchor';
 import { atom } from './atom';
 import { bell } from './bell';
 import { brush } from './brush';
@@ -28,6 +29,7 @@ export const iconRegistry: IconRegistry = {
   airVent,
   alignEndHorizontal,
   alignEndVertical,
+  anchor,
   atom,
   bell,
   brush,
