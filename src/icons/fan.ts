@@ -33,6 +33,10 @@ const fan: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .fan__blades {
+      animation: fan-spin 1s ease-in-out;
+    }
+
     @keyframes fan-spin {
       0% {
         transform: rotate(0deg);
@@ -40,10 +44,6 @@ const fan: AnimatedIcon = {
       100% {
         transform: rotate(360deg);
       }
-    }
-
-    .animated .fan__blades {
-      animation: fan-spin 1s ease-in-out;
     }
   `,
 };

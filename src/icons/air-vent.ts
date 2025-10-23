@@ -34,6 +34,11 @@ const airVent: AnimatedIcon = {
       stroke-dasharray: 100;
     }
 
+    .animated .air-vent__air--1,
+    .animated .air-vent__air--2 {
+      animation: air-blow 1s ease-in-out 2;
+    }
+
     @keyframes air-blow {
       0% {
         stroke-dashoffset: 100;
@@ -41,11 +46,6 @@ const airVent: AnimatedIcon = {
       100% {
         stroke-dashoffset: 0;
       }
-    }
-
-    .animated .air-vent__air--1,
-    .animated .air-vent__air--2 {
-      animation: air-blow 1s ease-in-out 2;
     }
   `,
 };

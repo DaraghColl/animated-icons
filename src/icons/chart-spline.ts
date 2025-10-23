@@ -30,6 +30,10 @@ const chartSpline: AnimatedIcon = {
       stroke-dasharray: 100;
     }
 
+    .animated .chart-spline__line {
+      animation: chart-spline-draw 3s ease-out;
+    }
+
     @keyframes chart-spline-draw {
       0% {
         stroke-dashoffset: 100;
@@ -37,10 +41,6 @@ const chartSpline: AnimatedIcon = {
       100% {
         stroke-dashoffset: 0;
       }
-    }
-
-    .animated .chart-spline__line {
-      animation: chart-spline-draw 3s ease-out;
     }
   `,
 };

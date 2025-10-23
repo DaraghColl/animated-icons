@@ -33,15 +33,6 @@ const keyboard: AnimatedIcon = {
       overflow: visible;
     }
 
-    @keyframes keyboard-key-fade-in {
-      0% {
-        opacity: 0;
-      }
-      100% {
-        opacity: 1;
-      }
-    }
-
     .animated .keyboard__key--1 {
       animation: keyboard-key-fade-in 1s ease-out;
     }
@@ -59,6 +50,15 @@ const keyboard: AnimatedIcon = {
     .animated .keyboard__key--4 {
       animation: keyboard-key-fade-in 1s ease-out 0.3s;
       animation-fill-mode: both;
+    }
+
+    @keyframes keyboard-key-fade-in {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
     }
   `,
 };

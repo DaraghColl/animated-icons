@@ -32,15 +32,6 @@ const bubbles: AnimatedIcon = {
       transform-origin: center center;
     }
 
-    @keyframes bubbles-fade-in {
-      0% {
-        opacity: 0;
-      }
-      100% {
-        opacity: 1;
-      }
-    }
-
     .animated .bubbles__line,
     .animated .bubbles__circle__1 {
       animation: bubbles-fade-in 1s ease-out;
@@ -54,6 +45,15 @@ const bubbles: AnimatedIcon = {
     .animated .bubbles__circle__3 {
       animation: bubbles-fade-in 1s ease-out 1s;
       animation-fill-mode: both;
+    }
+
+    @keyframes bubbles-fade-in {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
     }
   `,
 };

@@ -38,6 +38,20 @@ const atom: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .atom__center {
+      animation: atom-center-blink 1s ease-in-out;
+    }
+
+    .animated .atom__circle_1 {
+      animation: atom-circle-1-spin 1s ease-in-out;
+      transform-origin: center center;
+    }
+
+    .animated .atom__circle_2 {
+      animation: atom-circle-2-spin 1s ease-in-out;
+      transform-origin: center center;
+    }
+
     @keyframes atom-center-blink {
       0%,
       100% {
@@ -70,24 +84,6 @@ const atom: AnimatedIcon = {
       100% {
         transform: rotate(-180deg);
       }
-    }
-
-    .atom {
-      overflow: visible;
-    }
-
-    .animated .atom__center {
-      animation: atom-center-blink 1s ease-in-out;
-    }
-
-    .animated .atom__circle_1 {
-      animation: atom-circle-1-spin 1s ease-in-out;
-      transform-origin: center center;
-    }
-
-    .animated .atom__circle_2 {
-      animation: atom-circle-2-spin 1s ease-in-out;
-      transform-origin: center center;
     }
   `,
 };

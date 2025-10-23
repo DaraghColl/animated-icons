@@ -30,6 +30,10 @@ const chartLine: AnimatedIcon = {
       stroke-dasharray: 100;
     }
 
+    .animated .chart-line__line {
+      animation: chart-line-draw 3s ease-out;
+    }
+
     @keyframes chart-line-draw {
       0% {
         stroke-dashoffset: 100;
@@ -37,10 +41,6 @@ const chartLine: AnimatedIcon = {
       100% {
         stroke-dashoffset: 0;
       }
-    }
-
-    .animated .chart-line__line {
-      animation: chart-line-draw 3s ease-out;
     }
   `,
 };

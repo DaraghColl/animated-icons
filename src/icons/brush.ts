@@ -35,6 +35,10 @@ const brush: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .brush {
+      animation: brush-shake 1s ease-in-out;
+    }
+
     @keyframes brush-shake {
       0%,
       100% {
@@ -52,10 +56,6 @@ const brush: AnimatedIcon = {
       80% {
         transform: rotate(15deg);
       }
-    }
-
-    .animated .brush {
-      animation: brush-shake 1s ease-in-out;
     }
   `,
 };

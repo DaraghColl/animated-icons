@@ -34,6 +34,14 @@ const minus: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .minus__container {
+      animation: minus-container-rotate 1s ease-in-out forwards;
+    }
+
+    .animated .minus__line {
+      animation: minus-line-rotate 1s ease-in-out forwards;
+    }
+
     @keyframes minus-container-rotate {
       0% {
         transform: rotate(0deg);
@@ -50,14 +58,6 @@ const minus: AnimatedIcon = {
       100% {
         transform: rotate(180deg);
       }
-    }
-
-    .animated .minus__container {
-      animation: minus-container-rotate 1s ease-in-out forwards;
-    }
-
-    .animated .minus__line {
-      animation: minus-line-rotate 1s ease-in-out forwards;
     }
   `,
 };

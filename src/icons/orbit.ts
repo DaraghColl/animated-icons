@@ -34,6 +34,14 @@ const orbit: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .orbit__inner-circle {
+      animation: orbit-inner-circle-pulse 1s ease-in-out forwards;
+    }
+
+    .animated .orbit {
+      animation: orbit-rotate-scale 1s ease-in-out forwards; /* Added 'forwards' */
+    }
+
     @keyframes orbit-rotate-scale {
       0% {
         transform: rotate(0deg);
@@ -51,14 +59,6 @@ const orbit: AnimatedIcon = {
       50% {
         transform: scale(1.5);
       }
-    }
-
-    .animated .orbit__inner-circle {
-      animation: orbit-inner-circle-pulse 1s ease-in-out forwards;
-    }
-
-    .animated .orbit {
-      animation: orbit-rotate-scale 1s ease-in-out forwards; /* Added 'forwards' */
     }
   `,
 };

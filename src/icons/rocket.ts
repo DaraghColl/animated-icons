@@ -38,6 +38,14 @@ const rocket: AnimatedIcon = {
       transform-origin: center bottom;
     }
 
+    .animated .rocket {
+      animation: rocket-tilt 1s ease-in-out;
+    }
+
+    .animated .rocket__fire {
+      animation: rocket-fire-scale 1s ease-in-out;
+    }
+
     @keyframes rocket-tilt {
       0%,
       100% {
@@ -62,14 +70,6 @@ const rocket: AnimatedIcon = {
       50% {
         transform: scaleY(1.2);
       }
-    }
-
-    .animated .rocket {
-      animation: rocket-tilt 1s ease-in-out;
-    }
-
-    .animated .rocket__fire {
-      animation: rocket-fire-scale 1s ease-in-out;
     }
   `,
 };

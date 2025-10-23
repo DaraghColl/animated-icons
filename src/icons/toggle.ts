@@ -34,6 +34,10 @@ const toggle: AnimatedIcon = {
       transform-origin: center center;
     }
 
+    .animated .toggle__circle {
+      animation: toggle-move 1s ease-in-out;
+    }
+
     @keyframes toggle-move {
       0%,
       100% {
@@ -42,10 +46,6 @@ const toggle: AnimatedIcon = {
       50% {
         transform: translateX(8px);
       }
-    }
-
-    .animated .toggle__circle {
-      animation: toggle-move 1s ease-in-out;
     }
   `,
 };
