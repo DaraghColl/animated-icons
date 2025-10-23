@@ -1,16 +1,31 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useState, useEffect } from 'react';
 import { motion } from 'motion/react';
+import { Toaster } from 'sonner';
 import { IconGallery } from './components/IconGallery/IconGallery';
 import { GlobalIconStyles } from './components/GlobalStyles/GlobalIconStyles';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { CodeDialogProvider } from './context/CodeDialog/CodeDialog';
 
-// Lazy load CodeDialog to reduce initial bundle size (includes syntax-highlighter)
 const CodeDialog = lazy(() =>
   import('./components/CodeDialog/CodeDialog').then(module => ({ default: module.CodeDialog }))
 );
 
 function App() {
+  const [theme, setTheme] = useState<'dark' | 'light'>(() =>
+    document.documentElement.classList.contains('dark') ? 'dark' : 'light'
+  );
+
+  useEffect(() => {
+    const observer = new MutationObserver(() => {
+      setTheme(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class'],
+    });
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <CodeDialogProvider>
       <div className="mx-auto min-h-screen max-w-4xl p-8">
@@ -20,6 +35,7 @@ function App() {
         <Suspense fallback={null}>
           <CodeDialog />
         </Suspense>
+        <Toaster theme={theme} />
         {/* Header */}
         <div className="mt-5 mb-10 text-center">
           <motion.h1
